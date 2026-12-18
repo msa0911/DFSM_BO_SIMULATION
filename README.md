@@ -61,3 +61,24 @@ These values correspond to the degree-based plant implementation in this reposit
 | `bo_range_tuner.py` | Fits the Gaussian process, selects candidate pairs and extracts the largest rectangle of tested grid points meeting the error limit. |
 | `simulate_online_fuzzy.py` | Implements the fuzzy rules, centroid calculation and online controller comparisons. |
 | `plot_periodic_smc.py` | Runs the two reference trajectories and generates the figures and summary metrics. |
+
+
+## Authors and Affiliations
+
+- **Sahbi Boubaker** — Corresponding author  
+  Department of Computer & Network Engineering, College of Computer Science and Engineering, University of Jeddah, Jeddah, Saudi Arabia  
+  King Salman Center for Disability Research, Riyadh, Saudi Arabia  
+  Email: sboubaker@uj.edu.sa
+
+- **Mohammad Soleimani Amiri**  
+  Faculty of Artificial Intelligence and Cyber Security, Universiti Teknikal Malaysia Melaka, Melaka, Malaysia
+
+- **Rizauddin Ramli**  
+  Department of Mechanical and Manufacturing Engineering, Faculty of Engineering and Built Environment, Universiti Kebangsaan Malaysia, Selangor, Malaysia
+
+- **Habib Dimassi**  
+  Laboratory of Automatics, Electrical Systems and Environment (LASEE), Electrical Engineering Department, National Engineers School of Monastir, University of Monastir, Monastir, Tunisia
+
+- **Salim Hadj Said**  
+  Laboratory of Automatics, Electrical Systems and Environment (LASEE), Electrical Engineering Department, National Engineers School of Monastir, University of Monastir, Monastir, Tunisia
+
